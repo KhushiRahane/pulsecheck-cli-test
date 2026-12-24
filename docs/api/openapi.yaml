@@ -1,0 +1,16 @@
+openapi: 3.0.3
+info:
+  title: PulseCheck Webhook API
+  version: 1.0.0
+paths:
+  /v1/checks:
+    get:
+      summary: List recent health check runs
+      responses:
+        "200":
+          description: JSON array of check results
+    post:
+      summary: Trigger an on-demand health check
+      responses:
+        "202":
+          description: Check queued
