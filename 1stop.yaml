@@ -1,0 +1,11 @@
+include:
+  - "README.md"
+  - "docs/**/*.md"
+  - "docs/**/*.yaml"
+exclude:
+  - "docs/drafts/**"
+authoritative:
+  - "README.md"
+  - "docs/adr/**"
+restricted:
+  - "docs/restricted/**"
