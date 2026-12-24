@@ -1,0 +1,3 @@
+# Internal On-Call Runbook (Restricted)
+
+If `pulsecheck` reports repeated `502 Bad Gateway` errors on the payment gateway, rotate the webhook signing secret in the vault and restart the `edge-proxy` service.
