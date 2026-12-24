@@ -1,0 +1,17 @@
+# ADR 0001: Use SQLite for Local Endpoint Cache
+
+**Status:** Accepted
+**Date:** 2026-10-15
+
+## Context
+
+PulseCheck needs to store the last 30 days of endpoint latency history locally without requiring a separate database server.
+
+## Decision
+
+We will store historical check results in a local SQLite database at `~/.pulsecheck/history.db` using WAL mode for concurrent reads.
+
+## Consequences
+
+- Zero external database dependencies for developers.
+- Latency trend reports (`pulsecheck report --trend`) work offline.
